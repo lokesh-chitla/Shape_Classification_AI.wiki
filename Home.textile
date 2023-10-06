@@ -37,6 +37,8 @@ model.compile(optimizer='adam',
 
 model.fit(train_images, train_labels, epochs=num_epochs, validation_data=(test_images, test_labels))
 
+***
+
 **5. Evaluate and Fine-Tune the Model:**
 Evaluate the trained model using the test dataset to assess its performance. Fine-tune the model by adjusting hyperparameters, changing the architecture, or using techniques like transfer learning to improve accuracy.
 
